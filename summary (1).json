@@ -1,0 +1,19 @@
+{
+    "total_students": 500,
+    "overall_average": 60.19,
+    "highest_average": 87.2,
+    "lowest_average": 33.2,
+    "grade_distribution": {
+        "F": 251,
+        "D": 166,
+        "C": 77,
+        "B": 6
+    },
+    "department_count": {
+        "CS": 159,
+        "IT": 119,
+        "ECE": 94,
+        "Mechanical": 79,
+        "Commerce": 49
+    }
+}
